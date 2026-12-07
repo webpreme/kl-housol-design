@@ -9,10 +9,10 @@
 
 | 시안 | 파일 | 설명 |
 |---|---|---|
-| A | [main-a.html](./main-a.html) | 기존 시안을 요청하신 요구사항대로 수정 |
-| B | [main-b.html](./main-b.html) | 기존 시안을 요청하신 요구사항대로 수정 |
-| C | [main-c.html](./main-c.html) | 제공해주신 '명성산업' 홈페이지처럼 심플하게 구성 |
-| D | [main-d.html](./main-d.html) | 제공해주신 '명성산업' 홈페이지처럼 심플하게 구성 |
+| A | [main-a.html](https://webpreme.github.io/kl-housol-design/main-a.html) | 기존 시안을 요청하신 요구사항대로 수정 |
+| B | [main-b.html](https://webpreme.github.io/kl-housol-design/main-b.html) | 기존 시안을 요청하신 요구사항대로 수정 |
+| C | [main-c.html](https://webpreme.github.io/kl-housol-design/main-c.html) | 제공해주신 '명성산업' 홈페이지처럼 심플하게 구성 |
+| D | [main-d.html](https://webpreme.github.io/kl-housol-design/main-d.html) | 제공해주신 '명성산업' 홈페이지처럼 심플하게 구성 |
 
 ### 시안 A · B — 요청사항 반영 수정
 - GFRP 보강재 중심의 회사로 보이도록 구성
