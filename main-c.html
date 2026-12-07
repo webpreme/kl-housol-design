@@ -228,12 +228,12 @@ body{font-family:var(--font);color:var(--gray-900);background:var(--white);-webk
 /* 푸터 (mspvc: 짙은 바탕 · 좌 로고 / 중앙 TEL·FAX·E-MAIL·ADD / 우 4열 메뉴 · 하단 카피라이트 바) */
 .footer{background:var(--navy-900);color:var(--white)}
 .footer .footer-main{display:flex;align-items:flex-start;gap:96px;padding:88px 48px 80px}
-.footer .logo{flex:none;width:240px;font-size:32px;font-weight:800;letter-spacing:-0.03em;line-height:1}
 .footer .info{flex:1;display:grid;gap:14px}
 .footer .info div{display:flex;gap:24px;font-size:18px}
 .footer .info dt{flex:none;width:72px;font-size:16px;font-weight:600;color:rgba(255,255,255,.45)}
 .footer .info dd{font-weight:500;color:var(--white)}
 .footer .fmenu{display:flex;gap:56px}
+.footer .fmenu > div {min-width: 180px;}
 .footer .fmenu h3{margin-bottom:22px;font-size:17px;font-weight:700;color:var(--white)}
 .footer .fmenu li + li{margin-top:14px}
 .footer .fmenu a{font-size:16px;color:rgba(255,255,255,.5);transition:color .3s}
@@ -419,7 +419,6 @@ body{font-family:var(--font);color:var(--gray-900);background:var(--white);-webk
 
 <footer class="footer">
   <div class="footer-main">
-    <p class="logo">KL HOUSOL</p>
     <dl class="info">
       <div><dt>CEO</dt><dd>배상윤</dd></div>
       <div><dt>TEL</dt><dd>053-615-3662</dd></div>
