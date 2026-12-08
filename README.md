@@ -14,7 +14,7 @@
 | C | [main-c.html](https://webpreme.github.io/kl-housol-design/main-c.html) | 제공해주신 '명성산업' 홈페이지처럼 심플하게 구성 |
 | D | [main-d.html](https://webpreme.github.io/kl-housol-design/main-d.html) | 제공해주신 '명성산업' 홈페이지처럼 심플하게 구성 |
 | E | [main-e.html](https://webpreme.github.io/kl-housol-design/main-e.html) | 풀스크린 히어로 + 대형 'KL HOUSOL' 타이포, 명성산업 섹션 순서 적용 |
-| F | [main-f.html](https://webpreme.github.io/kl-housol-design/main-f.html) | 시안 E와 같은 구성 · 제품소개·적용 분야 이미지 2안(제품 근접 사진) |
+| F | [main-f.html](https://webpreme.github.io/kl-housol-design/main-f.html) | **확정 시안** · 시안 E 구성 + 밝게 보정한 메인 비주얼, 제품·적용 분야 이미지는 시안 C 기준 |
 
 ### 시안 A · B — 요청사항 반영 수정
 - GFRP 보강재 중심의 회사로 보이도록 구성
@@ -33,10 +33,11 @@
 - 메인 비주얼 3장 자동 전환(6초), 좌하단 대형 'KL HOUSOL' 타이포 + 우하단 슬라이드 인디케이터
 - 2026.12.08 수정: 메인 비주얼 1번 이미지를 교량 상판 GFRP 보강재 일몰 사진(빛내림, 남색 하늘 톤)으로 교체 — 2·3번 이미지와 톤을 맞춤
 
-### 시안 F — 이미지 2안
-- 시안 E와 레이아웃·문구는 같고, 제품소개(Products)·적용 분야(Applications) 이미지만 새로 제작
-- 참고하신 한국GFRP(kgfrp.com) PRODUCTS처럼 제품을 화면 가득 크게 보여주는 근접 사진으로 구성
-- 메인 비주얼과 같은 남색 하늘·일몰 톤으로 통일
+### 시안 F — 확정 (2026.12.08)
+- 시안 E와 레이아웃·문구 동일
+- 메인 비주얼 3장을 전체적으로 밝게 보정
+- 제품소개·적용 분야 이미지는 시안 C 이미지 사용 (용수시트 카드는 시안 C 스타일 제품 컷으로 새로 제작)
+- 바로가기(Support) 배경은 항만·교량 시공 현장 새 이미지 사용
 
 ## 메뉴 구성
 
