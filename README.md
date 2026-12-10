@@ -1,16 +1,48 @@
 # kl-housol-design
 
-케이엘하우솔(KL HOUSOL) 홈페이지 메인 디자인 시안 A~K
+케이엘하우솔(KL HOUSOL) 홈페이지 디자인 시안 — 확정 메인 시안과 서브페이지 13개
 
 > PC(1920px) 기준 시안입니다. 반응형은 적용되어 있지 않으니 PC 화면에서 확인해 주세요.
 > 각 HTML 파일은 이미지·CSS·JS가 모두 들어 있는 단일 파일이라, 내려받아 브라우저로 바로 열어보실 수 있습니다.
 
-## 확정시안
+## 확정 메인 시안 + 서브페이지 (2026.12.10)
 
-- 메인: [main.html](https://webpreme.github.io/kl-housol-design/main.html) — 시안 I 기준, 메뉴·제품 카드·적용 분야·바로가기에서 서브페이지로 이동
-- 서브: `sub/` 폴더 12페이지 — 인사말 · 연혁 · 오시는길 / GFRP 보강재 · 복합판넬 · 복합방수시트 · 용수시트 / 특허 · 인증서 · 시험성적서 / 적용분야 / 온라인문의
+| 구분 | 파일 |
+|---|---|
+| 메인 | [main.html](https://webpreme.github.io/kl-housol-design/main.html) |
 
-## 메인 시안
+### 서브페이지 (13개)
+
+| 1차 메뉴 | 페이지 | 파일 |
+|---|---|---|
+| 회사소개 | 인사말 | [sub/greeting.html](https://webpreme.github.io/kl-housol-design/sub/greeting.html) |
+|  | 연혁 | [sub/history.html](https://webpreme.github.io/kl-housol-design/sub/history.html) |
+|  | 오시는길 | [sub/location.html](https://webpreme.github.io/kl-housol-design/sub/location.html) |
+| 제품소개 | GFRP 보강재 | [sub/prd-gfrp.html](https://webpreme.github.io/kl-housol-design/sub/prd-gfrp.html) |
+|  | 준불연 알루미늄 복합판넬 | [sub/prd-panel.html](https://webpreme.github.io/kl-housol-design/sub/prd-panel.html) |
+|  | 복합방수시트 | [sub/prd-sheet.html](https://webpreme.github.io/kl-housol-design/sub/prd-sheet.html) |
+|  | 친환경방수시트 | [sub/prd-water.html](https://webpreme.github.io/kl-housol-design/sub/prd-water.html) |
+| 인증사항 | 특허 | [sub/patent.html](https://webpreme.github.io/kl-housol-design/sub/patent.html) |
+|  | 인증서 | [sub/certificate.html](https://webpreme.github.io/kl-housol-design/sub/certificate.html) |
+|  | 시험성적서 | [sub/report.html](https://webpreme.github.io/kl-housol-design/sub/report.html) |
+| 공사실적 | 적용사례 | [sub/case.html](https://webpreme.github.io/kl-housol-design/sub/case.html) |
+|  | 적용분야 | [sub/application.html](https://webpreme.github.io/kl-housol-design/sub/application.html) |
+| 온라인문의 | 문의하기 | [sub/contact.html](https://webpreme.github.io/kl-housol-design/sub/contact.html) |
+
+- 메인과 서브 모두 상단 메뉴·전체 메뉴·푸터가 같은 구성입니다.
+- 고객사 원고·자료를 그대로 사용했고, 자료가 없는 부분은 제작사가 임시로 채웠습니다. 임시로 채운 내용과 확인이 필요한 항목은 별도 문서(자료요청 정리 엑셀)에 정리되어 있습니다.
+
+### 2026.12.10 수정 사항 (고객사 수정 요청 반영)
+- **명칭 변경**: '알루미늄 준불연 복합판넬' → **준불연 알루미늄 복합판넬**, '용수시트' → **친환경방수시트** (메뉴·메인·서브 전체)
+- **메뉴**: 4번째 메뉴를 **공사실적**(적용사례 · 적용분야 2개 하위 페이지)으로 변경하고, **적용사례** 페이지를 새로 추가
+- **적용분야**: 제품별(GFRP 보강재 · 준불연 알루미늄 복합판넬 · 복합방수시트 · 친환경방수시트) 구성으로 개편, 실제 시공 사진 반영
+- **메인 제품 카드**: GFRP 카드에 **다웰바 · 락볼트** 추가(메쉬 삭제), 판넬·친환경방수시트 카드 사진 교체
+- **GFRP 보강재**: 메쉬 삭제, 다웰바·락볼트를 '개발 진행중' 카드로 추가
+- **준불연 알루미늄 복합판넬 / 친환경방수시트**: 상단 소개 문구를 고객사 원고로 교체, 판넬 컬러 차트 추가
+- **연혁**: 2009.11 · 2010.08 · 2012.03 항목 추가, 2011.06 항목 제외(고객사 수정 작업 중)
+- **인증사항**: 특허 1건(유리섬유 메쉬와 부직포 합지형 복합 방수시트) · GFRP 보강근 인장시험 성적서 3건 추가
+
+## 이전 메인 시안 A~K (참고)
 
 | 시안 | 파일 | 설명 |
 |---|---|---|
@@ -69,10 +101,10 @@
 | 1차 메뉴 | 2차 메뉴 |
 |---|---|
 | 회사소개 | 인사말 · 연혁 · 오시는길 |
-| 제품소개 | GFRP 보강재 · 알루미늄 준불연 복합판넬 · 복합방수시트(용수시트 · RTPO) · 부표시트(PP · PE) |
+| 제품소개 | GFRP 보강재 · 준불연 알루미늄 복합판넬 · 복합방수시트 · 친환경방수시트 |
 | 인증사항 | 특허 · 인증서 · 시험성적서 |
-| 공사실적 | 에코 · 크로스캠 · 해외 시공사례 |
+| 공사실적 | 적용사례 · 적용분야 |
 | 온라인문의 | 문의하기 |
 
 - 푸터 메뉴도 위 메뉴 구성과 동일합니다.
-- 시안에 사용된 이미지는 임시 이미지이며, 실제 사진(공사실적 현장 사진 등)은 자료를 받아 교체할 예정입니다.
+- 일부 이미지는 임시 이미지이며, 실제 사진은 자료를 받아 교체할 예정입니다.
