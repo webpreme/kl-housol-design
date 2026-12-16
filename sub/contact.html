@@ -17,7 +17,7 @@ table{border-collapse:collapse;width:100%}
 
 /* 토큰 */
 :root{
-  --navy-950:#060D20;--navy-900:#0A1631;--navy-800:#0F2350;--navy-700:#16306E;--navy-500:#2B55B8;--navy-300:#9DB6EE;--navy-100:#E8EEF9;
+  --navy-950:#0A1631;--navy-900:#0F2350;--navy-800:#16306E;--navy-700:#1E3F8F;--navy-500:#2B55B8;--navy-300:#9DB6EE;--navy-100:#E8EEF9;
   --gray-900:#16191F;--gray-700:#4A505B;--gray-500:#7A818D;--gray-300:#C9CED6;--gray-200:#E4E7EC;--gray-100:#F2F4F7;--gray-50:#F7F8FA;--white:#fff;
   --font:'Pretendard Variable','Pretendard',sans-serif;
   --container:1520px;--gutter:40px;--header-h:90px;--section-py:200px;--title-gap:72px;--radius:20px;
@@ -34,6 +34,7 @@ body{font-family:var(--font);color:var(--gray-900);background:var(--white);-webk
 .display-medium{font-size:64px;line-height:1.2;font-weight:700;letter-spacing:-0.03em}
 .display-large{font-size:52px;line-height:1.3;font-weight:700;letter-spacing:-0.025em}
 .heading-large{font-size:40px;line-height:1.35;font-weight:700;letter-spacing:-0.025em}
+.heading-medium{font-size:32px;line-height:1.35;font-weight:700;letter-spacing:-0.025em}
 .title-large{font-size:26px;line-height:1.4;font-weight:600;letter-spacing:-0.02em}
 .body-large{font-size:22px;line-height:1.6;font-weight:400;letter-spacing:-0.02em}
 .body-medium{font-size:20px;line-height:1.6;font-weight:400;letter-spacing:-0.02em}
@@ -68,9 +69,9 @@ body{font-family:var(--font);color:var(--gray-900);background:var(--white);-webk
 .header{--sub-h:298px;position:fixed;top:0;left:0;z-index:100;width:100%;color:var(--white);transition:transform .45s var(--ease),color .3s .15s}
 .header::before{content:'';position:absolute;left:0;right:0;top:0;height:var(--header-h);background:var(--navy-950);opacity:0;transition:opacity .3s .15s,height .4s var(--ease) .15s,background-color 0s .55s}
 .header.is-white{color:var(--gray-900)}
-.header.is-white::before{background:var(--white);opacity:1;transition:opacity .3s .15s,height .4s var(--ease) .15s;box-shadow:0 8px 28px rgba(10,22,49,.08)}
+.header.is-white::before{background:var(--white);opacity:1;transition:opacity .3s .15s,height .4s var(--ease) .15s;box-shadow:0 8px 28px rgba(15,35,80,.08)}
 .header.is-open{color:var(--gray-900);transition:transform .45s var(--ease),color .3s}
-.header.is-open::before{height:calc(var(--header-h) + var(--sub-h));background:var(--white);opacity:1;box-shadow:0 24px 48px rgba(10,22,49,.08);transition:opacity .3s,height .4s var(--ease)}
+.header.is-open::before{height:calc(var(--header-h) + var(--sub-h));background:var(--white);opacity:1;box-shadow:0 24px 48px rgba(15,35,80,.08);transition:opacity .3s,height .4s var(--ease)}
 .header.is-hide{transform:translateY(-100%)}
 .header .header-inner{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;height:var(--header-h);padding:0 48px}
 .header .logo strong{font-size:28px;font-weight:800;letter-spacing:-0.03em}
@@ -107,7 +108,7 @@ body{font-family:var(--font);color:var(--gray-900);background:var(--white);-webk
 /* 전체메뉴 (main-f 그대로) */
 .all-menu{position:fixed;inset:0;z-index:200;display:flex;flex-direction:column;justify-content:flex-start;background:var(--white);color:var(--gray-900);opacity:0;visibility:hidden;transition:opacity .5s,visibility .5s}
 .all-menu.is-open{opacity:1;visibility:visible}
-.all-menu::after{content:'KL HOUSOL';position:absolute;right:135px;bottom:56px;font-size:44px;font-weight:800;letter-spacing:-0.03em;color:rgba(22,48,110,.13);pointer-events:none}
+.all-menu::after{content:'KL HOUSOL';position:absolute;right:135px;bottom:56px;font-size:44px;font-weight:800;letter-spacing:-0.03em;color:rgba(30,63,143,.13);pointer-events:none}
 .all-menu .menu-img{position:absolute;left:0;top:0;bottom:0;width:451px;overflow:hidden}
 .all-menu .menu-img img{width:100%;height:100%;object-fit:cover}
 .all-menu .inner{position:relative;width:calc(100% - 451px);max-width:none;margin:0 0 0 451px;padding:150px 135px 0 90px}
@@ -131,7 +132,7 @@ body{font-family:var(--font);color:var(--gray-900);background:var(--white);-webk
 .sub-visual{position:relative;height:560px;overflow:hidden;background:var(--navy-950);color:var(--white)}
 .sub-visual > img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 2.4s var(--ease)}
 .sub-visual.is-ready > img{transform:none}
-.sub-visual::before{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(6,13,32,.35),rgba(6,13,32,0) 30%),linear-gradient(90deg,rgba(6,13,32,.45),rgba(6,13,32,0) 70%)}
+.sub-visual::before{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(10,22,49,.2),rgba(10,22,49,0) 30%),linear-gradient(90deg,rgba(10,22,49,.3),rgba(10,22,49,0) 70%)}
 .sub-visual .inner{position:relative;z-index:2;display:flex;flex-direction:column;justify-content:center;height:100%;padding-top:var(--header-h)}
 .sub-visual .eyebrow{color:var(--navy-300)}
 .sub-visual h1{margin-top:12px}
@@ -223,28 +224,28 @@ body{font-family:var(--font);color:var(--gray-900);background:var(--white);-webk
 
 /* 문의 띠 */
 .cta-section{background:var(--navy-700);color:var(--white)}
-.cta-section .inner{display:flex;align-items:center;justify-content:space-between;height:240px}
-.cta-section p{margin-top:8px;color:rgba(255,255,255,.75)}
+.cta-section .inner{display:flex;align-items:center;justify-content:space-between;height:160px}
+.cta-section p{margin-top:2px;color:rgba(255,255,255,.75)}
 .cta-section .btn-fill{background:var(--white);color:var(--navy-900)}
 .cta-section .btn-fill:hover{background:var(--navy-100)}
 
 /* 푸터 (main-f 그대로) */
 .footer{background:var(--navy-900);color:var(--white)}
-.footer .footer-main{display:flex;align-items:flex-start;gap:96px;padding:88px 48px 80px}
-.footer .info{flex:1;display:grid;gap:14px}
+.footer .footer-main{display:flex;align-items:flex-start;gap:96px;max-width:calc(var(--container) + var(--gutter)*2);margin:0 auto;padding:48px var(--gutter) 44px}
+.footer .info{flex:1;display:grid;gap:8px}
 .footer .info div{display:flex;gap:24px;font-size:18px}
 .footer .info dt{flex:none;width:72px;font-size:16px;font-weight:600;color:rgba(255,255,255,.45)}
 .footer .info dd{font-weight:500}
-.footer .fmenu{display:flex;gap:56px}
-.footer .fmenu > div{min-width:180px}
-.footer .fmenu h3{margin-bottom:22px;font-size:17px;font-weight:700}
-.footer .fmenu li + li{margin-top:14px}
+.footer .fmenu{display:flex;gap:40px}
+.footer .fmenu > div{min-width:120px}
+.footer .fmenu h3{margin-bottom:14px;font-size:17px;font-weight:700}
+.footer .fmenu li + li{margin-top:8px}
 .footer .fmenu a{font-size:16px;color:rgba(255,255,255,.5);transition:color .3s}
 .footer .fmenu a:hover{color:var(--white)}
-.footer .copy{padding:28px 0;background:var(--navy-950);text-align:center;font-size:15px;font-weight:600;letter-spacing:.02em;color:rgba(255,255,255,.85)}
+.footer .copy{padding:18px 0;background:var(--navy-950);text-align:center;font-size:15px;font-weight:600;letter-spacing:.02em;color:rgba(255,255,255,.85)}
 
 /* 토스트 */
-.toast{position:fixed;left:50%;bottom:48px;z-index:9999;display:flex;align-items:center;gap:10px;padding:16px 28px;border-radius:100px;background:var(--navy-900);color:#fff;font-size:16px;font-weight:500;box-shadow:0 12px 32px rgba(6,13,32,.25);opacity:0;visibility:hidden;transform:translate(-50%,16px);transition:opacity .3s,visibility .3s,transform .3s}
+.toast{position:fixed;left:50%;bottom:48px;z-index:9999;display:flex;align-items:center;gap:10px;padding:16px 28px;border-radius:100px;background:var(--navy-900);color:#fff;font-size:16px;font-weight:500;box-shadow:0 12px 32px rgba(10,22,49,.25);opacity:0;visibility:hidden;transform:translate(-50%,16px);transition:opacity .3s,visibility .3s,transform .3s}
 .toast.is-show{opacity:1;visibility:visible;transform:translate(-50%,0)}
 .toast::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--navy-300)}
 
@@ -256,7 +257,7 @@ body{font-family:var(--font);color:var(--gray-900);background:var(--white);-webk
 .sub-tab ul li a{height:56px}
 .sec .sec-head h2{margin-top:16px}
 .sec .sec-head p{margin-top:12px}
-.cta-section .inner{height:180px}
+.cta-section .inner{height:140px}
 .overview-section .sec-body{grid-template-columns:480px 1fr;gap:64px}
 .overview-section .spec{margin-top:28px}
 .overview-section .spec div{padding:16px 8px}
@@ -432,7 +433,7 @@ body{font-family:var(--font);color:var(--gray-900);background:var(--white);-webk
     <div class="inner">
       <div class="sec-head" data-reveal>
         <span class="sub-label">CONTACT</span>
-        <h2 class="heading-large">프로젝트에 맞는 소재를 상담하세요</h2>
+        <h2 class="heading-medium">프로젝트에 맞는 소재를 상담하세요</h2>
         <p class="body-medium">제품 규격·시공 범위·견적을 안내해 드립니다.</p>
       </div>
       <div class="sec-body">
