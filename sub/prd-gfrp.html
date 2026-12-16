@@ -185,7 +185,7 @@ body{font-family:var(--font);color:var(--gray-900);background:var(--white);-webk
 .overview-section .tx .desc + .desc{margin-top:12px}
 [id^="gfrp-"]{scroll-margin-top:calc(var(--header-h) + 72px)}
 /* 다웰바·락볼트 (개발 진행중) */
-.dev-section .cards{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.dev-section .cards{display:grid;grid-template-columns:1fr;gap:24px}
 .dev-section .cards li{display:flex;flex-direction:column;justify-content:space-between;gap:72px;min-height:260px;padding:40px 44px;border-radius:var(--radius);background:var(--gray-50)}
 .dev-section .cards li:first-child{background:var(--navy-900);color:var(--white)}
 .dev-section .cards .en{font-weight:700;letter-spacing:.06em;color:var(--navy-500)}
@@ -403,6 +403,8 @@ main > section.is-off{display:none}
 .structure-section .joint,.overview-section .tx .note{padding:24px 28px}
 .cs-sys .intro{padding:32px 36px}
 .care-section .lcc{padding:24px 32px}
+/* 다웰바·락볼트 탭: 카드 1개를 콘텐츠 폭에 맞춤 */
+.dev-section .cards{grid-template-columns:1fr}
 </style>
 </head>
 <body>
@@ -494,7 +496,7 @@ main > section.is-off{display:none}
 
   <!-- 소메뉴 탭 -->
   <nav class="sub-tab" aria-label="GFRP 소메뉴">
-    <ul><li><a href="#gfrp">GFRP 보강재</a></li><li><a href="#gfrp-straight">GFRP 직선형</a></li><li><a href="#gfrp-bent">GFRP 곡선형</a></li><li><a href="#gfrp-dowel">GFRP 다웰바</a></li></ul>
+    <ul><li><a href="#gfrp">GFRP 보강재</a></li><li><a href="#gfrp-straight">GFRP 직선형</a></li><li><a href="#gfrp-bent">GFRP 곡선형·절곡형</a></li><li><a href="#gfrp-dowel">다웰바</a></li><li><a href="#gfrp-lockbolt">락볼트</a></li></ul>
   </nav>
 
   <!-- 제품 개요 -->
@@ -587,13 +589,25 @@ main > section.is-off{display:none}
   <section class="sec prd-section dev-section" id="gfrp-dev" data-tab="gfrp-dowel">
     <div class="inner">
       <div class="sec-head" data-reveal>
-        <span class="sub-label">DOWEL BAR · ROCK BOLT</span>
-        <h2 class="heading-large">다웰바 · 락볼트</h2>
+        <span class="sub-label">DOWEL BAR</span>
+        <h2 class="heading-large">다웰바</h2>
         <p class="body-medium">콘크리트 보강용으로 개발을 진행하고 있는 제품입니다.</p>
       </div>
       <ul class="sec-body cards">
         <li id="gfrp-dowel" data-reveal><div><h3 class="title-large">다웰바</h3><span class="state caption">개발 진행중</span></div></li>
-        <li id="gfrp-lockbolt" data-reveal style="--d:.06s"><div><h3 class="title-large">락볼트</h3><span class="state caption">개발 진행중</span></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec prd-section dev-section" data-tab="gfrp-lockbolt">
+    <div class="inner">
+      <div class="sec-head" data-reveal>
+        <span class="sub-label">ROCK BOLT</span>
+        <h2 class="heading-large">락볼트</h2>
+        <p class="body-medium">콘크리트 보강용으로 개발을 진행하고 있는 제품입니다.</p>
+      </div>
+      <ul class="sec-body cards">
+        <li id="gfrp-lockbolt" data-reveal><div><h3 class="title-large">락볼트</h3><span class="state caption">개발 진행중</span></div></li>
       </ul>
     </div>
   </section>
@@ -725,7 +739,7 @@ addEventListener('keydown', e => {
   const tab = document.querySelector('.sub-tab');
   const links = [...tab.querySelectorAll('a')];
   const panels = [...document.querySelectorAll('main > section[data-tab]')];
-  const alias = { 'gfrp-lockbolt': 'gfrp-dowel', 'gfrp-dev': 'gfrp-dowel' };
+  const alias = { 'gfrp-dev': 'gfrp-dowel' };
   const show = () => {
     const hash = location.hash.slice(1);
     const id = alias[hash] || hash;
