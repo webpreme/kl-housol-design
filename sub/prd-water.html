@@ -447,6 +447,11 @@ body main .cta-section .inner .btn-fill { height: 46px; min-height: 0; padding-t
 .structure-section .ppt-fig img{display:block;width:100%;height:auto}
 /* 시트 롤 전체가 보이게 */
 .overview-section .pic img{object-fit:contain;object-position:center}
+
+/* 섹션 배경: 홀수 흰색, 짝수 옅은 하늘색 */
+.sec.structure-section.is-gray .ppt-fig{box-sizing:content-box;padding:32px;border-radius:var(--radius);background:var(--white)}
+.sec.feature-section .cards li:not(:first-child){background:var(--gray-50)}
+.sec.bg-section.is-gray .card{background:var(--white)}
 </style>
 </head>
 <body>
@@ -553,7 +558,7 @@ body main .cta-section .inner .btn-fill { height: 46px; min-height: 0; padding-t
   </section>
 
   <!-- 공법 구성 -->
-  <section class="sec structure-section pt-0" data-tab="water">
+  <section class="sec is-gray structure-section" data-tab="water">
     <div class="inner">
       <div class="sec-head" data-reveal>
         <span class="sub-label">STRUCTURE</span>
@@ -566,7 +571,7 @@ body main .cta-section .inner .btn-fill { height: 46px; min-height: 0; padding-t
     </div>
   </section>
 
-  <section class="sec is-gray feature-section" data-tab="water">
+  <section class="sec feature-section" data-tab="water">
     <div class="inner">
       <div class="sec-head" data-reveal>
         <span class="sub-label">FEATURES</span>
@@ -598,7 +603,7 @@ body main .cta-section .inner .btn-fill { height: 46px; min-height: 0; padding-t
   </section>
 
   <!-- 개발배경 -->
-  <section class="sec bg-section" data-tab="water">
+  <section class="sec is-gray bg-section" data-tab="water">
     <div class="inner">
       <div class="sec-head" data-reveal>
         <span class="sub-label">BACKGROUND</span>
