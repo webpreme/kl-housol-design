@@ -318,6 +318,14 @@ body{font-family:var(--font);color:var(--gray-900);background:var(--white);-webk
 .cs-eff li:first-child,.feature-section .cards li:first-child{background:var(--navy-900);color:var(--white)}
 .cs-eff li:first-child .ico,.feature-section .cards li:first-child .ico{color:var(--navy-300)}
 .cs-eff li:first-child p,.feature-section .cards li:first-child p{color:rgba(255,255,255,.75)}
+
+/* 상담 바 축소 */
+@media (min-width: 1025px) {
+body main .cta-section .inner { height: 100px; }
+body main .cta-section .inner .heading-medium { font-size: 24px; line-height: 1.35; }
+body main .cta-section .inner .body-medium { font-size: 16px; line-height: 1.5; }
+body main .cta-section .inner .btn-fill { height: 46px; min-height: 0; padding-top: 0; padding-bottom: 0; font-size: 16px; }
+}
 </style>
 </head>
 <body>

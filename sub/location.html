@@ -311,7 +311,15 @@ body{font-family:var(--font);color:var(--gray-900);background:var(--white);-webk
 .cs-sys .intro{padding:32px 36px}
 .care-section .lcc{padding:24px 32px}
 </style>
-<style>/* 회사 전경 + 지도 */.map-section .sec-body{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}.map-section .company{position:relative;min-height:440px;overflow:hidden;border-radius:var(--radius)}.map-section .company img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.map-section .map{min-width:0}</style>
+<style>/* 회사 전경 + 지도 */.map-section .sec-body{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}.map-section .company{position:relative;min-height:440px;overflow:hidden;border-radius:var(--radius)}.map-section .company img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.map-section .map{min-width:0}
+/* 상담 바 축소 */
+@media (min-width: 1025px) {
+body main .cta-section .inner { height: 100px; }
+body main .cta-section .inner .heading-medium { font-size: 24px; line-height: 1.35; }
+body main .cta-section .inner .body-medium { font-size: 16px; line-height: 1.5; }
+body main .cta-section .inner .btn-fill { height: 46px; min-height: 0; padding-top: 0; padding-bottom: 0; font-size: 16px; }
+}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">

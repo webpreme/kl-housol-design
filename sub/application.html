@@ -343,6 +343,14 @@ main > section.is-off{display:none}
 /* 소메뉴 탭 바로 아래 섹션은 흰 배경 */
 .sec.prd-field.is-gray{background:var(--white)}
 .sec.prd-field.is-gray .grp{background:var(--gray-50)}
+
+/* 상담 바 축소 */
+@media (min-width: 1025px) {
+body main .cta-section .inner { height: 100px; }
+body main .cta-section .inner .heading-medium { font-size: 24px; line-height: 1.35; }
+body main .cta-section .inner .body-medium { font-size: 16px; line-height: 1.5; }
+body main .cta-section .inner .btn-fill { height: 46px; min-height: 0; padding-top: 0; padding-bottom: 0; font-size: 16px; }
+}
 </style>
 </head>
 <body>

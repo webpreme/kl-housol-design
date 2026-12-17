@@ -324,7 +324,15 @@ main > section.is-off{display:none}
 .cs-eff li:first-child .ico,.feature-section .cards li:first-child .ico{color:var(--navy-300)}
 .cs-eff li:first-child p,.feature-section .cards li:first-child p{color:rgba(255,255,255,.75)}
 </style>
-<style>/* 가로 긴 사진 */.prd-field .wide-photo{margin-top:16px}.prd-field .wide-photo img{display:block;width:100%;border-radius:14px}</style>
+<style>/* 가로 긴 사진 */.prd-field .wide-photo{margin-top:16px}.prd-field .wide-photo img{display:block;width:100%;border-radius:14px}
+/* 상담 바 축소 */
+@media (min-width: 1025px) {
+body main .cta-section .inner { height: 100px; }
+body main .cta-section .inner .heading-medium { font-size: 24px; line-height: 1.35; }
+body main .cta-section .inner .body-medium { font-size: 16px; line-height: 1.5; }
+body main .cta-section .inner .btn-fill { height: 46px; min-height: 0; padding-top: 0; padding-bottom: 0; font-size: 16px; }
+}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
