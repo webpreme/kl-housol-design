@@ -462,6 +462,8 @@ body main .cta-section .inner .btn-fill { height: 46px; min-height: 0; padding-t
 /* 패널 구조 표 */
 .structure-section .inner .sec-body .tbl{width:100%;background:var(--white);}
 /* 구성 스택 */
+.structure-section .inner .sec-body{grid-template-columns:minmax(0,1fr);}
+.structure-section .inner .sec-body > div:first-child{width:100%;max-width:1000px;margin:0 auto;}
 .structure-section .inner .sec-body .stack-row{display:grid;grid-template-columns:420px minmax(0,1fr);column-gap:64px;align-items:center;margin-top:40px;}
 .structure-section .inner .sec-body .stack-row .stack{display:block;width:100%;height:auto;}
 /* 시험성적서 확대 */
