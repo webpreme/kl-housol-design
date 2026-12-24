@@ -336,6 +336,14 @@ body{font-family:var(--font);color:var(--gray-900);background:var(--white);-webk
 .hero-section{min-height:640px}
 }
 </style>
+<style>/* 메인 타이틀 한 줄 */
+@media (min-width:1025px){
+.hero-section .hero-title .inner{max-width:none;margin:0;padding:0 48px}
+.hero-section .hero-side{right:48px}
+.hero-section .hero-title h1{font-size:min(64px,calc((100vw - 500px) / 19.4));white-space:nowrap}
+.hero-section .hero-title h1 br{display:none}
+}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
@@ -402,9 +410,8 @@ body{font-family:var(--font);color:var(--gray-900);background:var(--white);-webk
     <i class="hero-line"></i>
     <div class="hero-title"><div class="inner">
       <p class="eyebrow">자체 설계 · 자체 제작 · 자체 생산</p>
-      <h1>설비부터 제품까지,<br>100% 자체 기술력</h1>
-      <p class="hero-sub">우리가 만든 기계로, 우리가 만듭니다.</p>
-      <p class="hero-desc body-small">독자적인 기계 설계 및 제작 기술을 기반으로 생산설비부터 최종 제품까지 직접 책임집니다.</p>
+      <h1>기술을 설계하고, 설비를 만들고, <br>제품을 완성합니다.</h1>
+      <p class="hero-sub">설비 개발부터 제품 생산까지, 축적된 자체 기술력으로 차별화된 품질을 만들어갑니다.</p>
     </div></div>
     <div class="hero-side">
       <p class="side-num"><b>01</b>/ 02</p>

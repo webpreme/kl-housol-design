@@ -312,8 +312,8 @@ body{font-family:var(--font);color:var(--gray-900);background:var(--white);-webk
 .care-section .lcc{padding:24px 32px}
 
 </style>
-<style>/* 지도 가운데 배치 */.map-section .sec-body{display:flex;justify-content:center}
-.map-section .map{width:calc((100% - 24px)/2);min-width:0}
+<style>/* 지도 화면 너비에 맞춤 */.map-section .sec-body{display:flex;justify-content:center}
+.map-section .map{width:100%;height:560px;min-width:0}
 </style>
 </head>
 <body>
@@ -525,7 +525,7 @@ document.querySelectorAll('[data-copy]').forEach(btn => btn.addEventListener('cl
   if (!box) return;
   if (!(window.daum && daum.roughmap && daum.roughmap.Lander)) return;   // 로드 실패 시 이미지 유지
   box.classList.add('is-kakao');
-  new daum.roughmap.Lander({ timestamp: '1797311425133', key: '63e5jodqnhx', mapWidth: String(box.clientWidth), mapHeight: '440' }).render();
+  new daum.roughmap.Lander({ timestamp: '1797311425133', key: '63e5jodqnhx', mapWidth: String(box.clientWidth), mapHeight: '560' }).render();
 })();
 </script>
 </body>
