@@ -1,0 +1,339 @@
+.cate-tab ul{display:grid;grid-template-columns:repeat(4,1fr);max-width:calc(var(--container) + var(--gutter)*2);margin:0 auto;padding:0 var(--gutter)}
+.cate-tab a{display:flex;align-items:center;justify-content:center;height:80px;margin-top:12px;border-radius:16px 16px 0 0;font-size:18px;font-weight:500;color:rgba(255,255,255,.7);transition:color .3s,background .3s}
+.cate-tab a:hover{color:var(--white);background:rgba(255,255,255,.12)}
+.cate-tab a.is-on{background:var(--white);font-weight:700;color:var(--navy-900)}
+
+/* 공통 섹션 (라벨 + 제목 / 첫 섹션 타이틀 display-large, 이후 heading-large) */
+.sec{padding:var(--section-py) 0}
+.sec.is-gray{background:var(--gray-50)}
+.sec .sec-head{text-align:center}
+.sec .sec-head h2{margin-top:20px}
+.sec .sec-head p{margin-top:20px;color:var(--gray-700)}
+.sec .sec-body{margin-top:var(--title-gap)}
+.tbl{border-top:2px solid var(--navy-900);font-size:18px;line-height:1.5}
+.tbl th,.tbl td{padding:20px 24px;border-bottom:1px solid var(--gray-200);text-align:center;vertical-align:middle}
+.tbl thead th{background:var(--navy-900);font-weight:600;color:var(--white)}
+.tbl tbody th{background:var(--gray-100);font-weight:600}
+.tbl td{color:var(--gray-700)}
+.tbl .our{background:var(--navy-100);font-weight:700;color:var(--navy-700)}
+.tbl thead .our{background:var(--navy-700);color:var(--white)}
+
+/* 제품 개요 */
+.overview-section .sec-body{display:grid;grid-template-columns:560px 1fr;gap:80px;align-items:center}
+.overview-section .pic{overflow:hidden;aspect-ratio:4/3;border-radius:var(--radius);background:var(--gray-100)}
+.overview-section .pic img{width:100%;height:100%;object-fit:cover}
+.overview-section .tx h3{color:var(--navy-700)}
+.overview-section .tx .desc{margin-top:24px;color:var(--gray-700)}
+.overview-section .spec{margin-top:40px;border-top:2px solid var(--navy-900)}
+.overview-section .spec div{display:flex;gap:32px;padding:22px 8px;border-bottom:1px solid var(--gray-200);font-size:18px}
+.overview-section .spec dt{flex:none;width:100px;font-weight:600;color:var(--gray-500)}
+.overview-section .spec dd{font-weight:500}
+.overview-section .note{margin-top:24px;padding:28px 32px;border-radius:14px;background:var(--navy-900);color:var(--white)}
+
+/* 개발배경 (kgfrp 적용분야 카드: 이미지 + 모서리 라벨 + 제목·설명) */
+.bg-section .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.bg-section .card{overflow:hidden;border-radius:var(--radius);background:var(--white)}
+.bg-section .card .pic{position:relative;aspect-ratio:16/10;overflow:hidden}
+.bg-section .card .pic img{width:100%;height:100%;object-fit:cover}
+.bg-section .card .pic span{position:absolute;left:0;bottom:0;padding:10px 20px;border-top-right-radius:14px;background:var(--navy-700);font-size:16px;font-weight:600;color:var(--white)}
+.bg-section .card .tx{padding:36px 36px 44px}
+.bg-section .card .tx p{margin-top:12px;color:var(--gray-700)}
+
+/* 공법 구성 */
+.structure-section .sec-body{display:grid;grid-template-columns:560px 1fr;gap:80px;align-items:center}
+.structure-section .stack{width:100%;height:auto}
+.structure-section .stack .num circle{fill:var(--white);stroke:var(--gray-300)}
+.structure-section .stack .num text{font-family:var(--font);font-size:13px;font-weight:700;text-anchor:middle;fill:var(--gray-700)}
+.structure-section .tbl td:last-child{text-align:left}
+.structure-section .stack .ly{cursor:pointer;transition:opacity .4s,transform .45s var(--ease)}
+.structure-section.is-hover .stack .ly{opacity:.28}
+.structure-section .stack .ly.is-on{opacity:1;transform:translateX(-16px)}
+.structure-section .stack .ly.is-on .num circle{fill:var(--navy-700);stroke:var(--navy-700)}
+.structure-section .stack .ly.is-on .num text{fill:var(--white)}
+.structure-section .tbl tbody tr[data-ly]{cursor:pointer}
+.structure-section .tbl tbody tr[data-ly] td{transition:background .3s,color .3s}
+.structure-section .tbl tbody tr.is-on td{background:var(--navy-100)}
+.structure-section .tbl tbody tr.is-on td.no{color:var(--navy-700)}
+.structure-section .tbl td.no{width:80px;text-align:center;font-weight:700;color:var(--navy-500)}
+.structure-section .tbl td strong{color:var(--gray-900)}
+.structure-section .tbl th.grp{width:150px}
+
+/* 공법 특징 (kgfrp 핵심기술: 아이콘 카드, 첫 카드 짙은 색) */
+.feature-section .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.feature-section .cards li{display:flex;flex-direction:column;gap:32px;min-height:340px;padding:40px 36px;border-radius:var(--radius);background:var(--white)}
+.feature-section .cards li:first-child{background:var(--navy-900);color:var(--white)}
+.feature-section .cards .ico{width:56px;height:56px;stroke-width:1.5;color:var(--navy-500)}
+.feature-section .cards li:first-child .ico{color:var(--navy-300)}
+.feature-section .cards p{margin-top:12px;color:var(--gray-700)}
+.feature-section .cards li:first-child p{color:rgba(255,255,255,.7)}
+.feature-section .compare{margin-top:var(--title-gap)}
+.feature-section .compare h3{margin-bottom:28px;text-align:center}
+.feature-section .compare .tbl tbody th{width:240px}
+.feature-section .compare .tbl td{width:calc(50% - 120px)}
+.feature-section .compare .src{margin-top:16px;font-size:16px;color:var(--gray-500)}
+
+/* 방식성능 (mspvc: 밑줄 탭 + 동그라미 제목 + 진한 머리 표) */
+.perf-section .kpi{display:grid;grid-template-columns:repeat(4,1fr);border-top:2px solid var(--navy-900);border-bottom:1px solid var(--gray-200)}
+.perf-section .kpi li{padding:40px 32px;text-align:center}
+.perf-section .kpi li + li{border-left:1px solid var(--gray-200)}
+.perf-section .kpi span{font-size:16px;font-weight:600;color:var(--gray-500)}
+.perf-section .kpi b{display:block;margin-top:12px;font-size:52px;line-height:1.1;font-weight:700;letter-spacing:-0.03em;color:var(--navy-700)}
+.perf-section .kpi b small{margin-left:6px;font-size:18px;font-weight:600}
+.perf-section .kpi p{margin-top:12px;font-size:16px;color:var(--gray-500)}
+.perf-section .tabs{display:flex;justify-content:center;margin-top:var(--title-gap);border-bottom:1px solid var(--gray-200)}
+.perf-section .tabs button{position:relative;height:72px;padding:0 48px;font-size:20px;font-weight:500;color:var(--gray-500);transition:color .3s}
+.perf-section .tabs button + button::before{content:'';position:absolute;left:0;top:50%;width:1px;height:16px;background:var(--gray-300);transform:translateY(-50%)}
+.perf-section .tabs button::after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--navy-700);transform:scaleX(0);transition:transform .35s var(--ease)}
+.perf-section .tabs button.is-on{font-weight:700;color:var(--navy-900)}
+.perf-section .tabs button.is-on::after{transform:scaleX(1)}
+.perf-section .panel{display:none;margin-top:56px}
+.perf-section .panel.is-on{display:block}
+.perf-section .panel .ptit{display:flex;align-items:center;justify-content:space-between;margin-bottom:24px}
+.perf-section .panel .ptit h3{display:flex;align-items:center;gap:12px}
+.perf-section .panel .ptit h3::before{content:'';width:18px;height:18px;border:5px solid var(--navy-500);border-radius:50%}
+.perf-section .panel .ptit span{display:inline-flex;align-items:center;gap:8px;font-size:16px;font-weight:600;color:var(--navy-700)}
+.perf-section .panel .ptit span .ico{width:18px;height:18px}
+.perf-section .tbl{font-size:17px}
+.perf-section .tbl th,.perf-section .tbl td{padding:16px 18px}
+
+/* 유지관리성 */
+.care-section .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.care-section .steps li{overflow:hidden;border-radius:var(--radius);background:var(--white)}
+.care-section .steps svg{display:block;width:100%;height:auto}
+.care-section .steps .tx{padding:28px 32px 36px}
+.care-section .steps em{font-style:normal;font-size:16px;font-weight:700;color:var(--navy-500)}
+.care-section .steps strong{display:block;margin-top:6px}
+.care-section .steps p{margin-top:8px;color:var(--gray-700)}
+.care-section .lcc{margin-top:24px;padding:32px 40px;border-radius:14px;background:var(--white);text-align:center;color:var(--gray-700)}
+.care-section .lcc b{color:var(--navy-700)}
+
+/* 수질 안전성 (kgfrp: 사진 줄 + 캡션) */
+.safe-section .photos{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.safe-section .photos figure{overflow:hidden}
+.safe-section .photos img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:var(--radius)}
+.safe-section .photos figcaption{margin-top:20px;text-align:center}
+.safe-section .photos figcaption em{display:block;font-style:normal;font-size:16px;font-weight:600;color:var(--gray-500)}
+.safe-section .photos figcaption strong{display:block;margin-top:4px}
+.safe-section .result{margin-top:56px}
+.safe-section .result h3{margin-bottom:24px;text-align:center}
+.safe-section .result ul{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--navy-900);border-bottom:1px solid var(--gray-200)}
+.safe-section .result li{display:flex;flex-direction:column;align-items:center;gap:12px;padding:40px 24px;text-align:center}
+.safe-section .result li + li{border-left:1px solid var(--gray-200)}
+.safe-section .result .ico{width:40px;height:40px;stroke-width:1.6;color:var(--navy-500)}
+.safe-section .result span{font-size:16px;color:var(--gray-500)}
+
+/* 적용분야·시공현장 */
+.apply-section .apply{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.apply-section .apply li{display:flex;align-items:center;gap:24px;padding:36px 40px;border-radius:var(--radius);background:var(--white)}
+.apply-section .apply .ico{width:56px;height:56px;stroke-width:1.5;color:var(--navy-500)}
+.apply-section .apply span{display:block;font-size:16px;font-weight:600;color:var(--gray-500)}
+.apply-section .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:56px}
+.apply-section .gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius)}
+.apply-section .gallery figcaption{margin-top:16px;text-align:center;font-size:16px;color:var(--gray-500)}
+
+/* 문의 띠 */
+.cta-section{background:var(--navy-700);color:var(--white)}
+.cta-section .inner{display:flex;align-items:center;justify-content:space-between;height:160px}
+.cta-section p{margin-top:2px;color:rgba(255,255,255,.75)}
+.cta-section .btn-fill{background:var(--white);color:var(--navy-900)}
+.cta-section .btn-fill:hover{background:var(--navy-100)}
+
+/* 푸터 (main-f 그대로) */
+.footer{background:var(--navy-900);color:var(--white)}
+.footer .footer-main{display:flex;align-items:flex-start;gap:96px;max-width:calc(var(--container) + var(--gutter)*2);margin:0 auto;padding:48px var(--gutter) 44px}
+.footer .info{flex:1;display:grid;gap:8px}
+.footer .info div{display:flex;gap:24px;font-size:18px}
+.footer .info dt{flex:none;width:72px;font-size:16px;font-weight:600;color:rgba(255,255,255,.45)}
+.footer .info dd{font-weight:500}
+.footer .fmenu{display:flex;gap:40px}
+.footer .fmenu > div{min-width:120px}
+.footer .fmenu h3{margin-bottom:14px;font-size:17px;font-weight:700}
+.footer .fmenu li + li{margin-top:8px}
+.footer .fmenu a{font-size:16px;color:rgba(255,255,255,.5);transition:color .3s}
+.footer .fmenu a:hover{color:var(--white)}
+.footer .copy{padding:18px 0;background:var(--navy-950);text-align:center;font-size:15px;font-weight:600;letter-spacing:.02em;color:rgba(255,255,255,.85)}
+
+/* 토스트 */
+.toast{position:fixed;left:50%;bottom:48px;z-index:9999;display:flex;align-items:center;gap:10px;padding:16px 28px;border-radius:100px;background:var(--navy-900);color:#fff;font-size:16px;font-weight:500;box-shadow:0 12px 32px rgba(10,22,49,.25);opacity:0;visibility:hidden;transform:translate(-50%,16px);transition:opacity .3s,visibility .3s,transform .3s}
+.toast.is-show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.toast::before{content:'';width:8px;height:8px;border-radius:50%;background:var(--navy-300)}
+
+.overview-section .tx .desc + .desc{margin-top:12px}
+.cs-factory .cs-tech{display:grid;grid-template-columns:600px 1fr;gap:80px;align-items:center}
+.cs-factory .cs-tech .tx h3,.cs-factory .cs-sys>h3{margin-bottom:24px}
+.cs-factory ul>li{position:relative;padding-left:16px;color:var(--gray-700)}.cs-factory ul>li+li{margin-top:12px}
+.cs-factory ul>li::before{content:'';position:absolute;left:0;top:.7em;width:5px;height:5px;border-radius:50%;background:var(--navy-500)}
+.cs-factory ul.sub{margin-top:12px}.cs-factory ul.sub>li::before{border-radius:0;width:6px;height:6px;clip-path:polygon(0 0,100% 50%,0 100%)}
+.cs-factory .cs-fig{display:block;width:100%;height:auto}
+.cs-factory .cs-sys{margin-top:96px}.cs-factory .cs-sys .fig{padding:0;background:none}
+.cs-factory .intro{margin-top:40px;padding:40px 48px;border-radius:var(--radius);background:var(--navy-900);color:var(--white)}
+.cs-factory .intro h4{margin-bottom:20px;color:var(--white)}.cs-factory .intro ul>li{color:var(--white)}.cs-factory .intro ul>li::before{background:var(--navy-300)}
+/* 소메뉴 탭 */
+.sub-tab{padding-top:64px;border-bottom:1px solid var(--gray-300);background:var(--white)}
+.sub-tab ul{display:flex;justify-content:center}
+.sub-tab ul li{position:relative;width:300px}
+.sub-tab ul li + li::before{content:'';position:absolute;left:0;top:50%;width:1px;height:22px;margin-top:-11px;background:var(--gray-300)}
+.sub-tab ul li a{position:relative;display:flex;align-items:center;justify-content:center;height:64px;font-size:20px;font-weight:500;color:var(--gray-900);opacity:.75;transition:opacity .3s}
+.sub-tab ul li a::after{content:'';position:absolute;left:0;right:0;bottom:-1px;height:5px;background:var(--navy-700);opacity:0}
+.sub-tab ul li a:hover{opacity:1}
+.sub-tab ul li a.is-on{font-weight:700;opacity:1}
+.sub-tab ul li a.is-on::after{opacity:1}
+main > section.is-off{display:none}
+/* 간격·비율 축소 */
+:root{--section-py:100px;--title-gap:56px}
+.sub-visual{height:420px}
+.cate-tab a{height:64px}
+.sub-tab{padding-top:40px}
+.sub-tab ul li a{height:56px}
+.sec .sec-head h2{margin-top:16px}
+.sec .sec-head p{margin-top:12px}
+.cta-section .inner{height:140px}
+.overview-section .sec-body{grid-template-columns:480px 1fr;gap:64px}
+.overview-section .spec{margin-top:28px}
+.overview-section .spec div{padding:16px 8px}
+.structure-section .sec-body,.cs-mat .sec-body{grid-template-columns:420px 1fr;gap:64px}
+.merit-section .cards li,.make-section .cards li,.feature-section .cards li,.core-section .cards li{min-height:0;gap:24px;padding:32px 28px}
+.merit-section .cards .ico,.feature-section .cards .ico,.core-section .cards .ico{width:44px;height:44px}
+.dev-section .cards li{min-height:0;gap:40px;padding:32px 36px}
+.feature-section .cards li .ico{flex:none}
+.prd-section .pics{min-height:440px}
+.prd-section .def,.structure-section .def{margin-top:32px}
+.prd-section .tx{gap:28px}
+.prd-section .types{margin-top:32px}
+.prd-section .types li{padding:24px}
+.test-section .sec-body{grid-template-columns:1fr 280px;gap:48px}
+.test-section .doc{padding:24px}
+.usage-section .gallery{margin-top:32px}
+.detail-section .card{grid-template-columns:1fr 240px;gap:32px;padding:32px}
+.solve-section .eq li.card{padding:32px}
+.process-section .steps .tx,.care-section .steps .tx{padding:20px 24px 28px}
+.safe-section .photos img,.cs-two img{aspect-ratio:2/1;object-fit:cover}
+.bg-section .card .pic{aspect-ratio:2/1}
+.bg-section .card .tx{padding:28px}
+.cs-factory .cs-tech{grid-template-columns:480px 1fr;gap:64px}
+.cs-factory .cs-sys{margin-top:56px}
+.cs-equip img{max-height:320px;object-fit:cover}
+.cs-site .sec-body img{aspect-ratio:2/1;object-fit:cover}
+.safe-section .result{margin-top:40px}
+.safe-section .result li{padding:28px 24px}
+.perf-section .kpi li{padding:28px 24px}
+.perf-section .panel{margin-top:40px}
+.apply-section .gallery{margin-top:40px}
+.apply-section .gallery img{aspect-ratio:16/10}
+.app-section .jump a{min-height:0;gap:32px;padding:32px 28px}
+.app-section .jump.is-prd a{min-height:0}
+.app-section .grp-title{margin-top:48px}
+.field-section .info{padding:36px 32px}
+.field-section .pic{aspect-ratio:4/3}
+.prd-field .grp{padding:32px}
+.prd-field .grp h3,.prd-field .cs-title{margin-bottom:24px}
+.prd-field .more{margin-top:32px}
+.prd-field .gal{grid-template-columns:repeat(5,1fr)}
+.prd-field .gal.is-3{grid-template-columns:repeat(3,1fr)}
+.prd-field .gal.is-3 img{aspect-ratio:16/10}
+.ceo-section .sec-body{grid-template-columns:480px 1fr;gap:64px}
+.ceo-section .pic{aspect-ratio:4/5}
+.ceo-section .tx .msg{margin-top:24px}
+.ceo-section .tx .sign{margin-top:32px;padding-top:24px}
+.biz-section .card .pic{aspect-ratio:4/3}
+.biz-section .card .tx{padding:24px 28px 28px}
+.history-section .milestone li{min-height:0;gap:24px;padding:32px 28px}
+.history-section .year{padding:28px 8px}
+.history-section .inner{grid-template-columns:360px 1fr}
+.map-section .map{height:440px}
+.contact-section .cards li,.quick-section .cards a{min-height:0;gap:32px;padding:32px 28px}
+.form-section .sec-body{grid-template-columns:400px 1fr}
+.form-section .info,.form-section .form{padding:36px}
+.doc-section .doc{grid-template-columns:180px 1fr;gap:32px;padding:28px}
+.more-section .links a{padding:32px}
+.status-section .cs-group + .cs-group{margin-top:100px}
+.status-section .cs-grid{margin-top:var(--title-gap)}
+/* 카드 통일 */
+.prd-field .grp:first-child{background:var(--white);color:inherit}
+.apply-section.is-gray .apply li{background:var(--white)}
+.usage-section.is-gray .uses li{background:var(--white)}
+.cs-eff li:first-child,.feature-section .cards li:first-child{background:var(--navy-900);color:var(--white)}
+.cs-eff li:first-child .ico,.feature-section .cards li:first-child .ico{color:var(--navy-300)}
+.cs-eff li:first-child p,.feature-section .cards li:first-child p{color:rgba(255,255,255,.75)}
+/* 표 여백 */
+.tbl th,.tbl td,.perf-section .tbl th,.perf-section .tbl td{padding:16px 20px}
+/* 카드 여백 */
+.core-section .cards li,.contact-section .cards li,.merit-section .cards li,.feature-section .cards li{padding:28px 24px}
+.field-section .info,.sec-body .grp{padding:28px 24px}
+.solve-section .eq li.card,.detail-section .cards li.card,.detail-section .cs-detail li.card{padding:28px 24px}
+.cs-extra figure.cs-concept,.sec-body>figure:not(.pic){padding:28px 24px}
+.form-section .info,.form-section .form{padding:28px}
+.prd-section .sec-body.cards li{padding:28px}
+.prd-section .def{padding:24px 36px}
+.apply-section .apply li,.sec-body.cs-feat li,.sec-body.cs-eff li{padding:28px 32px}
+.sec-body.cs-steps li{padding:20px 20px 24px}
+.cs-cover-stack{padding:36px}
+.structure-section .def{padding:24px 32px}
+.structure-section .joint,.overview-section .tx .note{padding:24px 28px}
+.cs-sys .intro{padding:32px 36px}
+.care-section .lcc{padding:24px 32px}
+/* 시트 롤 사진 비율 */
+.overview-section .pic{aspect-ratio:2000/1240}
+
+/* 소메뉴 탭 바로 아래 섹션은 흰 배경 */
+.sec.apply-section.is-gray{background:var(--white)}
+.sec.apply-section.is-gray .apply li{background:var(--gray-50)}
+
+/* 수질 안전성: 시공 전 2장 → 시공 후 2장 */
+.safe-section .photos{grid-template-columns:1fr 56px 1fr;gap:24px;align-items:start;max-width:none;margin-left:0;margin-right:0;padding-left:0;padding-right:0}
+.safe-section .photos figure{margin:0;padding:0}
+.safe-section .photos .pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.safe-section .photos .pair img{aspect-ratio:4/3}
+.safe-section .photos .arrow{display:flex;align-items:center;justify-content:center;width:56px;height:56px;margin-top:101px;border-radius:50%;background:var(--navy-700);color:var(--white)}
+.safe-section .photos .arrow .ico{width:24px;height:24px}
+/* 흰 섹션 위 카드 */.bg-section .card{background:var(--gray-100)}
+/* 개요 사진 높이 맞춤 */.overview-section .sec-body{grid-template-columns:560px 1fr;align-items:stretch}.overview-section .pic{position:relative;aspect-ratio:auto}.overview-section .pic img{position:absolute;inset:0;object-position:25% 50%}.overview-section .inner>.note{margin-top:32px;text-align:center}/* 시공사례 긴 사진 */.apply-section .wide-photo{margin-top:24px}.apply-section .wide-photo img{display:block;width:100%;border-radius:var(--radius)}
+.apply-section .photo-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:24px;margin-top:24px}.apply-section .photo-grid img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:var(--radius)}
+/* 상담 바 축소 */
+@media (min-width: 1025px) {
+body main .cta-section .inner { height: 100px; }
+body main .cta-section .inner .heading-medium { font-size: 24px; line-height: 1.35; }
+body main .cta-section .inner .body-medium { font-size: 16px; line-height: 1.5; }
+body main .cta-section .inner .btn-fill { height: 46px; min-height: 0; padding-top: 0; padding-bottom: 0; font-size: 16px; }
+}
+
+/* 공법의 구성: PPT 구성도 */
+.structure-section .sec-body{grid-template-columns:minmax(0,1fr);gap:40px}
+.structure-section .ppt-fig{max-width:1100px;margin:0 auto}
+.structure-section .ppt-fig img{display:block;width:100%;height:auto}
+/* 시트 롤 전체가 보이게 */
+.overview-section .pic img{object-fit:contain;object-position:center}
+
+/* 섹션 배경: 홀수 흰색, 짝수 옅은 하늘색 */
+.sec.structure-section.is-gray .ppt-fig{box-sizing:content-box;padding:32px;border-radius:var(--radius);background:var(--white)}
+.sec.feature-section .cards li:not(:first-child){background:var(--gray-50)}
+.sec.bg-section.is-gray .card{background:var(--white)}
+
+/* 생산기술 섹션 디자인 */
+.cs-factory.cs-system .cs-sys{margin-top:var(--title-gap)}
+.cs-factory.cs-system .cs-sys .fig{padding:48px 56px;border-radius:var(--radius);background:#fff}
+.cs-factory.cs-system .intro{display:grid;grid-template-columns:320px 1fr;gap:48px;align-items:center;margin-top:24px}
+.cs-factory.cs-system .intro h4{margin:0;word-break:keep-all}
+@media (max-width:1024px){.cs-factory.cs-system .intro{grid-template-columns:1fr;gap:24px}.cs-factory.cs-system .cs-sys .fig{padding:20px}}
+/* 개요 사진 통일 */
+@media (min-width: 1025px) {
+.overview-section .sec-body { display: grid; grid-template-columns: 560px minmax(0, 1fr); column-gap: 64px; align-items: stretch; }
+.overview-section .sec-body .pic { position: relative; align-self: stretch; width: 100%; height: auto; min-height: 0; aspect-ratio: auto; }
+.overview-section .sec-body .pic img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.overview-section .sec-body .tx { align-self: center; }
+}
+/* 구성 스택 */
+.structure-section .inner .sec-body .stack-row{display:grid;grid-template-columns:420px minmax(0,1fr);column-gap:64px;align-items:center;margin-top:40px;}
+.structure-section .inner .sec-body .stack-row .stack{display:block;width:100%;height:auto;}
+/* 공법의 구성 표 */
+.structure-section .inner .sec-body .tbl{width:100%;max-width:1164px;margin:0 auto;background:var(--white);}
+/* 공장 자동화 생산 */
+@media (min-width:1025px){.cs-factory .inner .cs-tech{grid-template-columns:720px minmax(0,1fr);column-gap:56px;}}
+.apply-section .photo-two,.apply-section .photo-four{display:grid;gap:24px;margin-top:24px}
+.apply-section .photo-two{grid-template-columns:repeat(2,1fr)}
+.apply-section .photo-four{grid-template-columns:repeat(4,1fr)}
+.apply-section .photo-two img{display:block;width:100%;aspect-ratio:2/1;object-fit:cover;border-radius:var(--radius)}
+.apply-section .photo-four img{display:block;width:100%;aspect-ratio:6/5;object-fit:cover;border-radius:var(--radius)}
+@media (max-width:640px){.apply-section .photo-two{grid-template-columns:1fr}.apply-section .photo-four{grid-template-columns:repeat(2,1fr)}}
+/* 본문 폭 1280 */
+main .inner,.cate-tab ul{max-width:1280px}
