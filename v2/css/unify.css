@@ -3,7 +3,7 @@
 /* 타이틀 : 섹션 제목 45 / 소제목 26, 영문은 제목 위 */
 main:not(#_) .sec-head h2.heading-large,main:not(#_) .sec-head h2.heading-medium{font-size:46px;line-height:1.3}
 main:not(#_) h3.heading-medium,main:not(#_) .rb-weight h3.heading-large,main:not(#_) .mk-custom h3.heading-medium,main:not(#_) h3.rb-choice{font-size:26px;line-height:1.4}
-main:not(#_) .sec-head .sub-label.rb-en{text-transform:none;margin-bottom:var(--label-gap,16px)}
+main:not(#_) .sec-head .sub-label.rb-en{text-transform:uppercase;font-weight:var(--label-fw);color:var(--label-color);margin-bottom:var(--label-gap,16px)}
 main:not(#_) section[data-tab="gfrp"]:not(.rb-intro) .sec-head .sub-label.rb-en{color:var(--navy-300);border-color:var(--navy-300)}
 
 /* 본문 : 라지 18 / 보통 16 */
@@ -189,3 +189,39 @@ main:not(#_) #gfrp-straight .st-std .std-fig .dim .line{stroke:var(--navy-900);s
 main:not(#_) #gfrp-straight .st-std .std-fig .dim .head{fill:var(--navy-900)}
 main:not(#_) #gfrp-straight .st-std .std-fig .ly .dim text{font-size:14px;fill:var(--navy-900);stroke:#fff;stroke-width:4px;paint-order:stroke}
 main:not(#_) #gfrp-straight .st-std .std-fig .ly .dim.is-big text{font-size:18px}
+
+/* 소개 카드 하단 */
+main:not(#_) #gfrp-straight .def,main:not(#_) section[data-tab="gfrp-bent"] .def{margin-top:40px}
+
+/* 형상별 소개 */
+main:not(#_) .bt-close p.body-medium{max-width:960px;margin:16px auto 0;word-break:keep-all}
+main:not(#_) .bt-close p.val{word-break:keep-all}
+
+/* 표 통일 */
+main:not(#_):not(#_):not(#_) table thead tr th{background:#E4E7EC;color:#16191F}
+main:not(#_):not(#_):not(#_) table thead tr th.our,main:not(#_):not(#_):not(#_) .rb-effect table thead tr th,main:not(#_):not(#_):not(#_) #gfrp-straight .st-std table.rb-table thead tr th.is-on{background:#0F2350;color:#fff}
+main:not(#_):not(#_):not(#_) table tbody tr th{background:#DDE1E8;color:#16191F;font-weight:600}
+main:not(#_):not(#_):not(#_) table tbody tr td{font-size:20px;font-weight:600;color:#16191F}
+main:not(#_):not(#_):not(#_) table tbody tr td:not(.our){background:#F4F5F7}
+main:not(#_):not(#_):not(#_) .is-gray table tbody tr td:not(.our){background:#fff}
+main:not(#_):not(#_):not(#_) table tbody tr td.our,main:not(#_):not(#_):not(#_) .structure-section table tbody tr.is-on td:not(#_),main:not(#_):not(#_):not(#_) #gfrp-straight .st-std table.rb-table tbody tr td.is-on{background:var(--pink-100)}
+main:not(#_):not(#_):not(#_) table tbody tr td.our,main:not(#_):not(#_):not(#_) .structure-section table tbody tr.is-on td:not(#_),main:not(#_):not(#_):not(#_) #gfrp-straight .st-std table.rb-table tbody tr td.is-on{font-weight:700}
+main:not(#_):not(#_):not(#_) table tbody tr td strong{font-weight:700}
+
+/* 곡선형 절곡형 */
+main:not(#_) .bt-curve .use-wide,main:not(#_) .bt-bent .use-wide,main:not(#_) .bt-compare .st-std{margin-top:48px}
+main:not(#_):not(#_):not(#_) .bt-compare table.rb-table{table-layout:fixed}
+main:not(#_):not(#_):not(#_) .bt-compare table.rb-table [data-ly]{transition:background .3s,color .3s}
+main:not(#_):not(#_):not(#_) .bt-compare table.rb-table thead tr th.is-on{background:#0F2350;color:#fff}
+main:not(#_):not(#_):not(#_) .bt-compare table.rb-table tbody tr td.is-on{background:var(--pink-100);font-weight:700}
+main:not(#_) .bt-bent .bt-cards{grid-template-columns:repeat(4,1fr);margin-top:32px}
+main:not(#_) .bt-bent .bt-cards>li{border:1px solid var(--gray-200)}
+main:not(#_) .bt-bent .bt-cards>li>h3{height:80px;margin:0;padding-top:0;padding-bottom:0;line-height:80px}
+main:not(#_) .bt-bent .bt-cards .pic{height:auto;padding:12px}
+main:not(#_) .bt-bent .bt-cards .pic img{width:100%;height:auto;aspect-ratio:1;object-fit:contain}
+main:not(#_) #gfrp-straight .sec-body .tx .st-prod .st-box p.st-size strong{display:block;margin-top:16px;font-size:32px;font-weight:700}
+main:not(#_) .mk-equip .mk-cards .shapes{grid-template-columns:repeat(2,1fr);gap:8px;padding:16px}
+main:not(#_) .mk-equip .mk-cards .shapes li{justify-content:center;gap:4px;padding:8px}
+main:not(#_) .mk-equip .mk-cards .shapes img{width:100%;height:100px;object-fit:contain}
+main:not(#_) .mk-equip .mk-cards .pic{padding:0}
+main:not(#_) .mk-equip .mk-cards .pic img{width:100%;height:100%;object-fit:cover;object-position:center bottom}
