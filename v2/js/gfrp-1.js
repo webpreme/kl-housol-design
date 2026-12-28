@@ -35,6 +35,13 @@ document.querySelectorAll('.structure-section').forEach(sec => {
   els.forEach(el => { el.addEventListener('mouseenter', () => on(+el.dataset.ly)); el.addEventListener('mouseleave', () => on(null)); });
 });
 
+/* 표준 규격 연동 */
+document.querySelectorAll('.st-std').forEach(std => {
+  const els = [...std.querySelectorAll('[data-ly]')];
+  const on = i => { std.classList.toggle('is-hover', i !== null); els.forEach(el => el.classList.toggle('is-on', +el.dataset.ly === i)); };
+  els.forEach(el => { el.addEventListener('mouseenter', () => on(+el.dataset.ly)); el.addEventListener('mouseleave', () => on(null)); });
+});
+
 /* 등장 효과 */
 const reveals = [...document.querySelectorAll('[data-reveal]')];
 if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
