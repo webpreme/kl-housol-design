@@ -8,7 +8,7 @@ table{border-collapse:collapse;width:100%}
 
 /* 토큰 */
 :root{
-  --navy-950:#0A1631;--navy-900:#0F2350;--navy-800:#16306E;--navy-700:#1E3F8F;--navy-500:#2B55B8;--navy-300:#9DB6EE;--navy-100:#E8EEF9;
+  --navy-950:#0A1631;--navy-900:#0F2350;--navy-800:#16306E;--navy-700:#1E3F8F;--navy-500:#2B55B8;--navy-300:#9DB6EE;--navy-100:#E8EEF9;--pink-100:#FDE8EF;
   --gray-900:#16191F;--gray-700:#4A505B;--gray-500:#7A818D;--gray-300:#C9CED6;--gray-200:#E4E7EC;--gray-100:#F2F4F7;--gray-50:#F7F8FA;--white:#fff;
   --font:'Pretendard Variable','Pretendard',sans-serif;
   --container:1520px;--gutter:40px;--header-h:90px;--section-py:200px;--title-gap:72px;--radius:20px;

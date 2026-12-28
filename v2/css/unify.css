@@ -74,7 +74,7 @@ main:not(#_) .rb-intro .rb-intro-body .tx p.body-medium{font-size:24px;line-heig
 main:not(#_) table.tbl tbody tr td,main:not(#_) table.rb-table tbody tr td,main:not(#_) table.num tbody tr td{font-size:20px}
 
 /* 비교표 강조 */
-main:not(#_) .rb-compare table.rb-table tbody tr td.our,main:not(#_) .rb-effect table.rb-table tbody tr td.our{font-size:22px}
+main:not(#_) .rb-compare table.rb-table tbody tr td.our,main:not(#_) .rb-effect table.rb-table tbody tr td.our{font-size:20px}
 
 /* 맞춤형 설비 */
 main:not(#_) .mk-equip .mk-cards>li>h3{height:80px;padding-top:0;padding-bottom:0;line-height:80px}
@@ -144,3 +144,48 @@ main:not(#_) #gfrp-straight .st-std .sec-head{margin-top:140px;margin-bottom:var
 /* 표준 규격 아이콘 */
 main:not(#_) #gfrp-straight .st-std table.rb-table tbody tr th .spec-th{display:grid;grid-template-columns:42px 96px;column-gap:12px;align-items:center;justify-content:center}
 main:not(#_) #gfrp-straight .st-std table.rb-table tbody tr th .spec-th .ico{width:42px;height:42px;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;color:var(--navy-900)}
+
+/* 강조 칸 */
+main:not(#_) table.tbl tbody tr td.our,main:not(#_) table.rb-table tbody tr td.our{background:var(--pink-100)}
+main:not(#_) .structure-section table.tbl tbody tr.is-on td,main:not(#_) #gfrp-straight .st-std table.rb-table tbody tr td.is-on{background:var(--pink-100)}
+main:not(#_) .rb-cmp::before{background:linear-gradient(var(--navy-900) 86px,var(--pink-100) 86px)}
+
+/* 도입 효과 구분 */
+main:not(#_) .rb-effect table.rb-table thead tr th:first-child{background:#0F2350;color:#fff}
+
+/* 보강재 소개 높이 */
+main:not(#_) .rb-intro .inner .rb-intro-body{grid-template-columns:608px 1fr;gap:48px;align-items:start}
+main:not(#_) .rb-intro .rb-intro-body .pic{position:relative;aspect-ratio:16/10}
+main:not(#_) .rb-intro .rb-intro-body .tx h3.heading-medium{margin-top:0;color:var(--gray-900);line-height:1.3}
+main:not(#_) .rb-intro .rb-intro-body .tx p.body-medium{font-size:22px;line-height:1.6}
+main:not(#_) .rb-intro .rb-intro-body .tx p:last-child{margin-bottom:0}
+
+/* 보강재 확대보기 */
+main:not(#_) .rb-intro .pic .thumb{position:absolute;inset:0;display:block;width:100%;height:100%;cursor:zoom-in}
+main:not(#_) .rb-intro .pic .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+main:not(#_) .rb-intro .pic .thumb::after{content:'';position:absolute;inset:0;background:rgba(10,22,49,0);transition:background .3s}
+main:not(#_) .rb-intro .pic .thumb .ico{position:absolute;left:50%;top:50%;z-index:2;width:56px;height:56px;padding:16px;border-radius:50%;background:var(--white);color:var(--navy-700);opacity:0;transform:translate(-50%,-50%) scale(.8);transition:opacity .3s,transform .3s var(--ease)}
+main:not(#_) .rb-intro .pic .thumb:hover img{transform:scale(1.04)}
+main:not(#_) .rb-intro .pic .thumb:hover::after{background:rgba(10,22,49,.35)}
+main:not(#_) .rb-intro .pic .thumb:hover .ico{opacity:1;transform:translate(-50%,-50%)}
+
+/* 곡선형 높이 */
+main:not(#_) section[data-tab="gfrp-bent"] .sec-body{grid-template-columns:624px 1fr;column-gap:48px;align-items:start}
+main:not(#_) section[data-tab="gfrp-bent"] .sec-body .pics{align-self:start}
+main:not(#_) section[data-tab="gfrp-bent"] .sec-body .pics figure{aspect-ratio:40/27;height:auto}
+main:not(#_) section[data-tab="gfrp-bent"] .sec-body>.tx table.feat{height:431px;margin-top:-5px;margin-bottom:-5px}
+main:not(#_) section[data-tab="gfrp-bent"] .sec-body>.tx table.feat thead tr th,main:not(#_) section[data-tab="gfrp-bent"] .sec-body>.tx table.feat tbody tr th,main:not(#_) section[data-tab="gfrp-bent"] .sec-body>.tx table.feat tbody tr td{padding-top:12px;padding-bottom:12px}
+
+/* 직선형 생산설비 */
+main:not(#_) #gfrp-straight .sec-body .tx .st-prod strong{font-size:40px;line-height:1.3}
+main:not(#_) #gfrp-straight .sec-body .tx .st-prod .st-box{margin-top:24px;padding:24px;border-radius:var(--radius);background:var(--gray-50)}
+main:not(#_) #gfrp-straight .sec-body .tx .st-prod .st-box p.body-medium{margin:0;font-size:24px;color:var(--navy-900)}
+main:not(#_) #gfrp-straight .sec-body .tx .st-prod .st-box p.st-size{margin-top:12px;padding:0;background:none;font-size:24px;font-weight:700;color:var(--navy-900)}
+
+/* 규격 치수선 */
+main:not(#_) #gfrp-straight .st-std .std-fig .ly .dim{opacity:0;transition:opacity .3s;pointer-events:none}
+main:not(#_) #gfrp-straight .st-std .std-fig .ly.is-on .dim{opacity:1}
+main:not(#_) #gfrp-straight .st-std .std-fig .dim .line{stroke:var(--navy-900);stroke-width:2;fill:none}
+main:not(#_) #gfrp-straight .st-std .std-fig .dim .head{fill:var(--navy-900)}
+main:not(#_) #gfrp-straight .st-std .std-fig .ly .dim text{font-size:14px;fill:var(--navy-900);stroke:#fff;stroke-width:4px;paint-order:stroke}
+main:not(#_) #gfrp-straight .st-std .std-fig .ly .dim.is-big text{font-size:18px}
