@@ -200,6 +200,11 @@ main:not(#_) .bt-close p.val{word-break:keep-all}
 /* 표 통일 */
 main:not(#_):not(#_):not(#_) table thead tr th{background:#E4E7EC;color:#16191F}
 main:not(#_):not(#_):not(#_) table thead tr th.our,main:not(#_):not(#_):not(#_) .rb-effect table thead tr th,main:not(#_):not(#_):not(#_) #gfrp-straight .st-std table.rb-table thead tr th.is-on{background:#0F2350;color:#fff}
+main:not(#_):not(#_):not(#_) #gfrp-straight .st-std table.rb-table thead tr th,main:not(#_):not(#_):not(#_) .structure-section table thead tr th{background:#0F2350;color:#fff}
+main:not(#_):not(#_):not(#_) #gfrp-straight .st-std table.rb-table thead tr th.is-on{background:var(--navy-700)}
+main:not(#_):not(#_):not(#_) .spec-section table thead tr th,main:not(#_):not(#_):not(#_) .perf-section table thead tr th{background:#0F2350;color:#fff}
+main:not(#_):not(#_):not(#_) .spec-section table thead tr th.our,main:not(#_):not(#_):not(#_) .perf-section table thead tr th.our{background:var(--navy-700)}
+main:not(#_):not(#_):not(#_) table.feat thead tr th,main:not(#_):not(#_):not(#_) table.use thead tr th{background:#0F2350;color:#fff}
 main:not(#_):not(#_):not(#_) table tbody tr th{background:#DDE1E8;color:#16191F;font-weight:600}
 main:not(#_):not(#_):not(#_) table tbody tr td{font-size:20px;font-weight:600;color:#16191F}
 main:not(#_):not(#_):not(#_) table tbody tr td:not(.our){background:#F4F5F7}
