@@ -58,10 +58,6 @@ main:not(#_) .st-spec>div>dt,main:not(#_) .overview-section .spec>div>dt{backgro
 main:not(#_) table.tbl.use tbody tr td{padding-left:44px}
 main:not(#_) .mk-equip .mk-cards>li.is-big>p{margin:0 12px}
 
-/* 카테고리 탭 */
-.cate-tab ul li a{font-size:22px;font-weight:600}
-.cate-tab ul li a.is-on{font-weight:700}
-
 /* 슬로건 */
 main:not(#_) .rb .sec-head p.rb-slogan{font-size:34px}
 
