@@ -219,7 +219,7 @@ main:not(#_):not(#_):not(#_) .bt-compare table.rb-table{table-layout:fixed}
 main:not(#_):not(#_):not(#_) .bt-compare table.rb-table [data-ly]{transition:background .3s,color .3s}
 main:not(#_):not(#_):not(#_) .bt-compare table.rb-table thead tr th.is-on{background:#0F2350;color:#fff}
 main:not(#_):not(#_):not(#_) .bt-compare table.rb-table tbody tr td.is-on{background:var(--pink-100);font-weight:700}
-main:not(#_) .bt-bent .bt-cards{grid-template-columns:repeat(4,1fr);margin-top:32px}
+main:not(#_) .bt-bent .bt-cards{grid-template-columns:repeat(5,1fr);margin-top:32px}
 main:not(#_) .bt-bent .bt-cards>li{border:1px solid var(--gray-200)}
 main:not(#_) .bt-bent .bt-cards>li>h3{height:80px;margin:0;padding-top:0;padding-bottom:0;line-height:80px}
 main:not(#_) .bt-bent .bt-cards .pic{height:auto;padding:12px}
@@ -230,3 +230,13 @@ main:not(#_) .mk-equip .mk-cards .shapes li{justify-content:center;gap:4px;paddi
 main:not(#_) .mk-equip .mk-cards .shapes img{width:100%;height:100px;object-fit:contain}
 main:not(#_) .mk-equip .mk-cards .pic{padding:16px}
 main:not(#_) .mk-equip .mk-cards .pic img{width:100%;height:100%;object-fit:cover;object-position:center bottom}
+/* 1229 직선형 규격 도식: 원톤 원, 표와 간격 */
+main:not(#_):not(#_) #gfrp-straight .st-std .std-fig{margin-bottom:48px}
+main:not(#_):not(#_) #gfrp-straight .st-std .std-fig .ly circle{display:inline;fill:var(--gray-300)}
+main:not(#_):not(#_) #gfrp-straight .st-std .std-fig .ly .dim text{stroke:var(--white)}
+/* 1229 곡선형·절곡형 적용분야 표: 가운데 정렬, 점 삭제 */
+main:not(#_):not(#_):not(#_) .bt-curve table.use tr th,main:not(#_):not(#_):not(#_) .bt-curve table.use tr td,main:not(#_):not(#_):not(#_) .bt-bent table.use tr th,main:not(#_):not(#_):not(#_) .bt-bent table.use tr td{padding-left:24px;padding-right:24px;text-align:center}
+main:not(#_):not(#_) .bt-curve table.use td::before,main:not(#_):not(#_) .bt-bent table.use td::before{display:none}
+/* 1229 형상 카드 5열: 제목 한 줄 */
+main:not(#_):not(#_) .bt-bent .bt-cards{gap:16px}
+main:not(#_):not(#_):not(#_) .bt-bent .bt-cards>li>h3{padding-left:4px;padding-right:4px;font-size:20px;white-space:nowrap}
